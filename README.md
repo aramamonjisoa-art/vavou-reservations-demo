@@ -2,7 +2,7 @@
 
 Démo en ligne d'une application de réservation pour un salon de coiffure : le client réserve en quelques clics, la gérante suit les rendez-vous dans son espace privé.
 
-**👉 Démo en ligne : _(lien à ajouter ici après publication)_**
+**👉 Démo en ligne : https://vavou-reservations-demo.vercel.app/**
 
 > ⚠️ **Démo front-end uniquement.** Aucun serveur, aucune base de données, aucun e-mail : tout est simulé dans le navigateur avec des données fictives (clients « Camille Exemple », « Léa Démo »…). Rien ne sort de votre appareil.
 
