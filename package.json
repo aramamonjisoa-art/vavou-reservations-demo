@@ -1,0 +1,8 @@
+{
+  "name": "vavou-reservation-demo",
+  "private": true,
+  "description": "Démo cliquable (données fictives) de l'application de réservation Vavou Coiffure",
+  "scripts": { "build": "python3 build.py" },
+  "dependencies": { "react": "18.3.1", "react-dom": "18.3.1", "gsap": "3.12.5" },
+  "devDependencies": { "esbuild": "0.24.0" }
+}
